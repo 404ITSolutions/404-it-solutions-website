@@ -124,6 +124,13 @@
   .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
   .media{border-radius:var(--radius);overflow:hidden}
   .media img{width:100%;height:100%;object-fit:cover}
+  .group-label{font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:8px 0 18px}
+  .grid+.group-label{margin-top:44px}
+  .mcard{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .mcard img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .mcard .body{padding:22px 24px 26px}
+  .integrated{display:flex;gap:20px;align-items:flex-start;margin-top:24px;border-top:3px solid var(--orange)}
+  .integrated .icon{flex:none;margin:2px 0 0}
   .av-pair{display:grid;gap:24px}
   .av-pair .item{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
   .stack>*+*{margin-top:22px}
@@ -291,23 +298,43 @@
     </div>
   </section>
 
-  <!-- 4. AV & security -->
-  <section class="bg-black">
+  <!-- 4. AV, security & access control -->
+  <section class="bg-black" id="av-security">
     <div class="container">
-      <div class="section-head reveal"><h2>Audio Video &amp; Security Systems Installation</h2></div>
-      <div class="av-pair">
-        <div class="item reveal">
-          <div class="media"><img src="images/av.jpg" alt="Professional AV installation"></div>
-          <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h19"/><rect x="4" y="4" width="16" height="11" rx="1"/><path d="M12 15v3M8 21l4-3 4 3"/></svg><h3>Professional AV Solutions</h3><p>Transform your spaces with cutting-edge audio-visual technology. We design and install professional AV setups for conference rooms, classrooms, and commercial environments that enhance collaboration and communication.</p></div>
-        </div>
-        <div class="item reveal">
-          <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 15.5 4l2 7L5 14.5z"/><circle cx="14.5" cy="8.6" r="1.2"/><path d="M9 13.2V17H4"/><path d="M4 14.5v6"/></svg><h3>Advanced Security Systems</h3><p>Protect what matters most with state-of-the-art security installations. Our comprehensive solutions include CCTV surveillance and intelligent alarm monitoring for complete facility protection.</p></div>
-          <div class="media"><img src="images/security.jpg" alt="Security camera mounted on a building"></div>
-        </div>
-        <div class="grid g2">
-          <div class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17"/><path d="M2 21h20"/><circle cx="12" cy="12.5" r=".9"/><rect x="17.5" y="9" width="3.5" height="6" rx="1"/><circle cx="19.25" cy="11.2" r=".6"/></svg><h3>Access Control</h3><p>Control who gets in, and when. We install door readers and electronic locks that work with key fobs, cards, or phones, so you can add or remove access in seconds and see a log of every entry.</p></div>
-          <div class="card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/><path d="M14 17.5h-4a3 3 0 0 1-3-3V10"/></svg><h3>Integrated Solutions</h3><p>Seamlessly combine AV, cameras, and access control for unified control and enhanced operational efficiency across all your facilities.</p></div>
-        </div>
+      <div class="section-head reveal">
+        <span class="eyebrow">AV, SECURITY &amp; ACCESS</span>
+        <h2>Audio Video, Security &amp; Access Control Installation</h2>
+        <p class="lead">Designed, installed, and supported by one certified professional, for offices and homes alike, all running on a network built to handle it.</p>
+      </div>
+      <h3 class="group-label reveal">For businesses</h3>
+      <div class="grid g3">
+          <div class="mcard reveal">
+            <img src="images/av-meeting.jpg" alt="Meeting room with a wall-mounted display" loading="lazy">
+            <div class="body"><h3>Meeting Room &amp; Commercial AV</h3><p>Displays, projectors, video conferencing, and sound for boardrooms, classrooms, and commercial spaces, installed cleanly with one-touch control so meetings just start.</p></div>
+          </div>
+          <div class="mcard reveal">
+            <img src="images/av-camera.jpg" alt="Modern dome security camera on a ceiling" loading="lazy">
+            <div class="body"><h3>Security Cameras</h3><p>High-resolution PoE cameras with smart motion and person alerts, local recording, and live view from your phone. We specialize in UniFi Protect.</p></div>
+          </div>
+          <div class="mcard reveal">
+            <img src="images/av-access.jpg" alt="Card reader mounted beside a secure door" loading="lazy">
+            <div class="body"><h3>Access Control</h3><p>Door readers and electronic locks that open with a fob, card, or phone. Add or remove access in seconds and see a log of every entry. We specialize in UniFi Access.</p></div>
+          </div>
+      </div>
+      <h3 class="group-label reveal">For homes</h3>
+      <div class="grid g2">
+          <div class="mcard reveal">
+            <img src="images/av-home.jpg" alt="Home theater with a large projected screen" loading="lazy">
+            <div class="body"><h3>Home Theater &amp; Audio</h3><p>Custom home theaters, TV mounting with hidden wiring, and multi-room audio, calibrated for great picture and sound and controlled from one remote or app.</p></div>
+          </div>
+          <div class="mcard reveal">
+            <img src="images/av-smart.jpg" alt="Smart home devices including a camera, sensor, smart plug, and bulb" loading="lazy">
+            <div class="body"><h3>Smart Home Devices</h3><p>Setup and integration of smart lighting, thermostats, plugs, sensors, and video doorbells, connected securely to your network and working together in one app.</p></div>
+          </div>
+      </div>
+      <div class="card integrated reveal">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/><path d="M14 17.5h-4a3 3 0 0 1-3-3V10"/></svg>
+        <div><h3>Integrated Solutions</h3><p>AV, cameras, access control, and smart devices designed to work together on one reliable network, managed from one place, with one person to call when you need help.</p></div>
       </div>
     </div>
   </section>
@@ -431,20 +458,8 @@
     </div>
   </section>
 
-  <!-- 11. Home entertainment -->
-  <section class="bg-brown" id="residential">
-    <div class="container">
-      <div class="section-head reveal"><h2>Elevate Your Home Entertainment with Professional AV Installation</h2></div>
-      <div class="grid g3">
-        <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M10 8.2v5.6l4.8-2.8z"/><path d="M8 21h8M12 17v4"/></svg><h3>Custom Home Theater Setup</h3><p>Transform your living space into a cinematic masterpiece. We design and install custom home theaters with stunning visuals, immersive audio, and perfectly calibrated acoustics for an unparalleled experience.</p></div>
-        <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><circle cx="12" cy="14" r="4"/><circle cx="12" cy="14" r="1"/><circle cx="12" cy="6.5" r="1"/></svg><h3>Smart Entertainment Systems</h3><p>Integrate intelligent entertainment solutions throughout your home. Enjoy multi-room audio, seamless streaming, and effortless control for a personalized experience tailored to your lifestyle and preferences.</p></div>
-        <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M8.5 13.5a5 5 0 0 1 7 0"/><path d="M10.3 15.6a2.4 2.4 0 0 1 3.4 0"/><circle cx="12" cy="18" r=".6"/></svg><h3>Unified Control &amp; Automation</h3><p>Simplify your experience with our intuitive control systems. Manage all your AV components, lighting, and climate from a single interface, bringing harmony and convenience to your entire smart home ecosystem.</p></div>
-      </div>
-    </div>
-  </section>
-
   <!-- 12. Troubleshooting -->
-  <section class="bg-grey">
+  <section class="bg-brown">
     <div class="container">
       <div class="banner reveal"><img src="images/troubleshoot-banner.jpg" alt="Technician diagnosing a server rack"></div>
       <div class="section-head reveal">
@@ -462,7 +477,7 @@
   </section>
 
   <!-- 13. Residential network -->
-  <section class="bg-black">
+  <section id="residential" class="bg-grey">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">RESIDENTIAL SERVICES</span>
@@ -478,7 +493,7 @@
   </section>
 
   <!-- 14. Home solutions -->
-  <section class="bg-brown">
+  <section class="bg-black">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">HOME SOLUTIONS</span>
@@ -495,7 +510,7 @@
   </section>
 
   <!-- 15. Contact -->
-  <section class="bg-grey" id="contact">
+  <section class="bg-brown" id="contact">
     <div class="container split">
       <div class="reveal">
         <h2>Get In Touch: Let's Build Your IT Future Together</h2>
