@@ -161,6 +161,13 @@
   .stat p{color:var(--muted);font-size:.95rem}
 
   /* Contact */
+  .plan{display:flex;flex-direction:column}
+  .plan.featured{border:2px solid var(--orange)}
+  .plan .tag{align-self:flex-start;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:#1a0d04;background:var(--orange);border-radius:999px;padding:3px 10px;margin-bottom:14px}
+  .plan ul{list-style:none;margin:16px 0 24px;display:grid;gap:8px}
+  .plan li{display:flex;gap:10px;align-items:flex-start}
+  .plan li::before{content:"";flex:none;width:14px;height:8px;margin-top:6px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
+  .plan .btn{margin-top:auto;align-self:flex-start}
   .contact-list{display:grid;gap:18px;margin-top:26px}
   .contact-list .row{display:flex;gap:16px;align-items:flex-start}
   .contact-list .n{font-family:'Saira',sans-serif;color:var(--orange);font-weight:700;font-size:1.4rem;min-width:36px}
@@ -207,6 +214,7 @@
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <ul>
       <li><a href="#services">Services</a></li>
+      <li><a href="#plans">Support Plans</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#credentials">Credentials</a></li>
       <li><a href="#residential">Residential</a></li>
@@ -326,6 +334,42 @@
         <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20a3 3 0 0 1-3 2h-3"/></svg><h3>On-Site &amp; Remote Support</h3><p>Flexible support options deliver quick issue resolution wherever you are. Our technicians provide expert assistance both in-person and remotely for maximum convenience.</p></div>
         <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><h3>Vendor-Neutral Expertise</h3><p>Comprehensive knowledge across all major platforms and devices. We work with any technology stack to provide unbiased, expert recommendations and support.</p></div>
         <div class="card accent reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/></svg><h3>Proactive Maintenance</h3><p>Scheduled maintenance plans prevent costly downtime and extend equipment life. Stay ahead of issues with our preventative care approach.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6b. Support plans -->
+  <section class="on-brown" id="plans">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">SUPPORT PLANS</span>
+        <h2>Your IT Person, Without the Full-Time Hire</h2>
+        <p class="lead">Get help only when you need it, or hand us the day-to-day so problems get caught before they slow you down.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card plan reveal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.5l2 5-2.5 1.5a11 11 0 0 0 6 6l1.5-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></svg>
+          <h3>Pay Per Call</h3>
+          <p>Call when something needs fixing or you want a hand with a project. No contract and no monthly fee.</p>
+          <ul>
+            <li>On-site or remote help</li>
+            <li>Billed only for the time we spend</li>
+            <li>Ideal for occasional needs and small offices</li>
+          </ul>
+          <a class="btn btn-outline" href="mailto:info@404itsolutions.com?subject=Pay-per-call%20IT%20support">Request a Quote</a>
+        </div>
+        <div class="card plan featured reveal">
+          <span class="tag">Hands-off IT</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M15 15.5a3 3 0 1 1-.9-2.1"/><path d="M14.6 11.6v1.9h-1.9"/></svg>
+          <h3>Monthly Plan</h3>
+          <p>Your outsourced IT department for one predictable monthly fee, sized to your business.</p>
+          <ul>
+            <li>Proactive monitoring of your network and devices</li>
+            <li>Regular updates, patches, and maintenance</li>
+            <li>Priority response when issues come up</li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:info@404itsolutions.com?subject=Monthly%20IT%20plan">Request a Quote</a>
+        </div>
       </div>
     </div>
   </section>
