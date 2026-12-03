@@ -49,20 +49,9 @@
     display:inline-block;font-family:'Saira',sans-serif;font-weight:600;
     letter-spacing:.18em;font-size:.85rem;color:var(--orange);margin-bottom:.6rem
   }
-  .on-orange .eyebrow{color:var(--brown)}
   .container{max-width:var(--max);margin:0 auto;padding:0 24px}
 
   /* Starfield backdrop like the original */
-  .stars{
-    background-color:var(--black);
-    background-image:
-      radial-gradient(1px 1px at 20px 30px,rgba(255,255,255,.55),transparent 60%),
-      radial-gradient(1px 1px at 120px 80px,rgba(255,255,255,.35),transparent 60%),
-      radial-gradient(1.4px 1.4px at 200px 150px,rgba(255,255,255,.5),transparent 60%),
-      radial-gradient(1px 1px at 300px 40px,rgba(255,255,255,.3),transparent 60%),
-      radial-gradient(1px 1px at 360px 220px,rgba(255,255,255,.45),transparent 60%);
-    background-size:400px 260px;
-  }
 
   /* Header */
   header{
@@ -86,16 +75,14 @@
   .btn-primary:hover{background:var(--orange-deep);border-color:var(--orange-deep)}
   .btn-outline{color:#fff;background:transparent}
   .btn-outline:hover{background:rgba(254,126,46,.12)}
-  .on-orange .btn-primary{background:var(--brown);border-color:var(--brown);color:#fff}
-  .on-orange .btn-outline{border-color:var(--brown);color:var(--brown)}
   .btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
   .nav .btn{padding:8px 18px;font-size:.9rem}
 
   /* Sections */
   section{padding:96px 0}
-  .on-orange{background:var(--orange);color:#2a1607}
-  .on-orange h2,.on-orange h3{color:#fff}
-  .on-brown{background:var(--brown);}
+  .bg-black{background:#050505}
+  .bg-brown{background:var(--brown)}
+  .bg-grey{background:#1C1D20}
   .section-head{margin-bottom:44px}
   .center{text-align:center}
   .center .lead{margin:0 auto}
@@ -110,8 +97,7 @@
     border-radius:var(--radius);padding:28px
   }
   .card.accent{border-top:3px solid var(--orange)}
-  .on-orange .card{background:var(--brown);border-color:transparent;color:var(--text)}
-  .on-brown .card{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.07)}
+  .bg-brown .card{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.07)}
 
   /* Hero */
   .hero{padding:72px 0 96px}
@@ -128,9 +114,7 @@
   .why h3.sub{color:var(--orange);font-size:1.4rem;margin:.2rem 0 1rem}
 
   /* Core services */
-  .services{background:#F4EEE9;color:#2b2b2e}
-  .services h2,.services h3{color:#111}
-  .svc{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+  .svc{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:30px}
   .svc img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:3px solid var(--orange)}
   .svc .more{color:var(--orange-deep);font-weight:600;text-decoration:none;white-space:nowrap}
   .svc .more:hover{text-decoration:underline}
@@ -144,15 +128,11 @@
   .stack>*+*{margin-top:22px}
 
   /* Image-backed sections */
-  .bg-img{position:relative;background-size:cover;background-position:center}
-  .bg-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.86),rgba(5,5,5,.78))}
-  .bg-img>.container{position:relative}
 
   .step-num{
     width:48px;height:48px;border-radius:50%;background:var(--orange);color:#1a0d04;
     display:grid;place-items:center;font-weight:700;font-size:1.2rem;margin-bottom:16px
   }
-  .on-orange .step-num{background:#fff;color:var(--orange-deep)}
   .icon{
     width:44px;height:44px;margin-bottom:16px;color:var(--orange);
     fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round
@@ -231,7 +211,7 @@
 <main id="top">
 
   <!-- 1. Hero -->
-  <section class="hero stars">
+  <section class="hero bg-black">
     <div class="container hero-grid">
       <div class="reveal">
         <h1>Welcome to <span class="brand">4<span class="brand-0">0</span>4</span> IT Solutions: Your Complete Technology Partner</h1>
@@ -252,7 +232,7 @@
   </section>
 
   <!-- 2. Why us -->
-  <section class="why on-brown">
+  <section class="why bg-brown">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">WHY US</span>
@@ -272,7 +252,7 @@
   </section>
 
   <!-- 3. Core services -->
-  <section class="services" id="services">
+  <section class="services bg-grey" id="services">
     <div class="container">
       <div class="section-head center reveal"><h2>Our Core Services at a Glance</h2></div>
       <div class="grid g3">
@@ -311,7 +291,7 @@
   </section>
 
   <!-- 4. AV & security -->
-  <section class="on-orange">
+  <section class="bg-black">
     <div class="container">
       <div class="section-head reveal"><h2>Audio Video &amp; Security Systems Installation</h2></div>
       <div class="av-pair">
@@ -332,7 +312,7 @@
   </section>
 
   <!-- 5. Network -->
-  <section class="bg-img" style="background-image:url('images/network-bg.jpg')">
+  <section class="bg-brown">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">NETWORK EXCELLENCE</span>
@@ -347,7 +327,7 @@
   </section>
 
   <!-- 6. Hardware & software support -->
-  <section class="stars">
+  <section class="bg-grey">
     <div class="container split">
       <div class="reveal">
         <h2>Hardware &amp; Software Support You Can Count On</h2>
@@ -362,7 +342,7 @@
   </section>
 
   <!-- 6b. Support plans -->
-  <section class="on-brown" id="plans">
+  <section class="bg-black" id="plans">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">SUPPORT PLANS</span>
@@ -398,7 +378,7 @@
   </section>
 
   <!-- 7. Process -->
-  <section class="on-orange" id="process">
+  <section class="bg-brown" id="process">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">OUR PROCESS</span>
@@ -415,7 +395,7 @@
   </section>
 
   <!-- 8. Credentials -->
-  <section class="bg-img" id="credentials" style="background-image:url('images/success-bg.jpg')">
+  <section class="bg-grey" id="credentials">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">CREDENTIALS</span>
@@ -438,7 +418,7 @@
   </section>
 
   <!-- 10. Closing CTA -->
-  <section class="on-brown">
+  <section class="bg-black">
     <div class="container">
       <div class="section-head reveal"><h2><span class="brand">4<span class="brand-0">0</span>4</span> IT Solutions — Technology That Works For You</h2></div>
       <div class="grid g3">
@@ -451,7 +431,7 @@
   </section>
 
   <!-- 11. Home entertainment -->
-  <section class="stars" id="residential">
+  <section class="bg-brown" id="residential">
     <div class="container">
       <div class="section-head reveal"><h2>Elevate Your Home Entertainment with Professional AV Installation</h2></div>
       <div class="grid g3">
@@ -463,7 +443,7 @@
   </section>
 
   <!-- 12. Troubleshooting -->
-  <section class="on-brown">
+  <section class="bg-grey">
     <div class="container">
       <div class="banner reveal"><img src="images/troubleshoot-banner.jpg" alt="Technician diagnosing a server rack"></div>
       <div class="section-head reveal">
@@ -481,7 +461,7 @@
   </section>
 
   <!-- 13. Residential network -->
-  <section class="stars">
+  <section class="bg-black">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">RESIDENTIAL SERVICES</span>
@@ -497,7 +477,7 @@
   </section>
 
   <!-- 14. Home solutions -->
-  <section class="on-orange">
+  <section class="bg-brown">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">HOME SOLUTIONS</span>
@@ -514,7 +494,7 @@
   </section>
 
   <!-- 15. Contact -->
-  <section class="stars" id="contact">
+  <section class="bg-grey" id="contact">
     <div class="container split">
       <div class="reveal">
         <h2>Get In Touch: Let's Build Your IT Future Together</h2>
