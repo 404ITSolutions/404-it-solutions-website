@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 IT Solutions | Your Complete Technology Partner</title>
+<meta name="description" content="404 IT Solutions: low voltage wiring, network design and installation, AV and security systems, and hardware and software support for businesses and homes.">
+<meta property="og:title" content="404 IT Solutions | Your Complete Technology Partner">
+<meta property="og:description" content="Comprehensive IT services that drive growth and innovation. From infrastructure to security, we're your trusted technology partner.">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#FC8337;
+    --orange-deep:#E8742B;
+    --brown:#3B2414;
+    --brown-2:#4B1E01;
+    --black:#050505;
+    --text:#E5E0DF;
+    --muted:#CACACB;
+    --card:#141414;
+    --radius:18px;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{
+    font-family:'Roboto',system-ui,sans-serif;
+    color:var(--text);
+    background:var(--black);
+    line-height:1.6;
+    font-size:17px;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3,.stat-num,.step-num{font-family:'Saira',sans-serif;color:#fff;line-height:1.15}
+  h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:600}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:600;margin-bottom:.6rem}
+  h3{font-size:1.25rem;font-weight:600;margin-bottom:.4rem}
+  .lead{font-size:1.1rem;max-width:720px}
+  .eyebrow{
+    display:inline-block;font-family:'Saira',sans-serif;font-weight:600;
+    letter-spacing:.18em;font-size:.85rem;color:var(--orange);margin-bottom:.6rem
+  }
+  .on-orange .eyebrow{color:var(--brown)}
+  .container{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* Starfield backdrop like the original */
+  .stars{
+    background-color:var(--black);
+    background-image:
+      radial-gradient(1px 1px at 20px 30px,rgba(255,255,255,.55),transparent 60%),
+      radial-gradient(1px 1px at 120px 80px,rgba(255,255,255,.35),transparent 60%),
+      radial-gradient(1.4px 1.4px at 200px 150px,rgba(255,255,255,.5),transparent 60%),
+      radial-gradient(1px 1px at 300px 40px,rgba(255,255,255,.3),transparent 60%),
+      radial-gradient(1px 1px at 360px 220px,rgba(255,255,255,.45),transparent 60%);
+    background-size:400px 260px;
+  }
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(5,5,5,.82);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.06)
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .nav img{height:46px;width:auto}
+  .nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+  .nav ul a{text-decoration:none;font-weight:500;color:var(--text);font-size:.95rem}
+  .nav ul a:hover{color:var(--orange)}
+  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+
+  /* Buttons */
+  .btn{
+    display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;
+    text-decoration:none;border:2px solid var(--orange);transition:.2s;font-size:1rem
+  }
+  .btn-primary{background:var(--orange);color:#1a0d04}
+  .btn-primary:hover{background:var(--orange-deep);border-color:var(--orange-deep)}
+  .btn-outline{color:#fff;background:transparent}
+  .btn-outline:hover{background:rgba(252,131,55,.12)}
+  .on-orange .btn-primary{background:var(--brown);border-color:var(--brown);color:#fff}
+  .on-orange .btn-outline{border-color:var(--brown);color:var(--brown)}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .nav .btn{padding:8px 18px;font-size:.9rem}
+
+  /* Sections */
+  section{padding:96px 0}
+  .on-orange{background:var(--orange);color:#2a1607}
+  .on-orange h2,.on-orange h3{color:#fff}
+  .on-brown{background:var(--brown);}
+  .section-head{margin-bottom:44px}
+  .center{text-align:center}
+  .center .lead{margin:0 auto}
+
+  .grid{display:grid;gap:24px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius);padding:28px
+  }
+  .card.accent{border-top:3px solid var(--orange)}
+  .on-orange .card{background:var(--brown);border-color:transparent;color:var(--text)}
+  .on-brown .card{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.07)}
+
+  /* Hero */
+  .hero{padding:72px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero p{margin-top:20px;font-size:1.12rem;max-width:560px}
+  .hero-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:7/10;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+
+  /* Why us */
+  .why h3.sub{color:var(--orange);font-size:1.4rem;margin:.2rem 0 1rem}
+
+  /* Core services */
+  .services{background:#F4EEE9;color:#2b2b2e}
+  .services h2,.services h3{color:#111}
+  .svc{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+  .svc img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:3px solid var(--orange)}
+
+  /* Split media */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .media{border-radius:var(--radius);overflow:hidden}
+  .media img{width:100%;height:100%;object-fit:cover}
+  .av-pair{display:grid;gap:24px}
+  .av-pair .item{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+  .stack>*+*{margin-top:22px}
+
+  /* Image-backed sections */
+  .bg-img{position:relative;background-size:cover;background-position:center}
+  .bg-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.86),rgba(5,5,5,.78))}
+  .bg-img>.container{position:relative}
+
+  .step-num{
+    width:48px;height:48px;border-radius:50%;background:var(--orange);color:#1a0d04;
+    display:grid;place-items:center;font-weight:700;font-size:1.2rem;margin-bottom:16px
+  }
+  .on-orange .step-num{background:#fff;color:var(--orange-deep)}
+
+  /* Stats & quote */
+  .stat-num{font-size:3.4rem;color:var(--orange);font-weight:700}
+  .stat .label{font-family:'Saira',sans-serif;color:#fff;font-size:1.2rem;font-weight:600}
+  .stat p{color:var(--muted);font-size:.95rem}
+  blockquote{
+    font-family:'Saira',sans-serif;font-size:1.35rem;color:#fff;line-height:1.5;
+    border-left:4px solid var(--orange);padding:8px 0 8px 24px;margin:40px 0
+  }
+
+  /* Contact */
+  .contact-list{display:grid;gap:18px;margin-top:26px}
+  .contact-list .row{display:flex;gap:16px;align-items:flex-start}
+  .contact-list .n{font-family:'Saira',sans-serif;color:var(--orange);font-weight:700;font-size:1.4rem;min-width:36px}
+  .contact-list h3{margin-bottom:2px}
+
+  .banner{border-radius:var(--radius);overflow:hidden;margin:0 0 40px;max-height:300px}
+  .banner img{width:100%;height:300px;object-fit:cover}
+
+  footer{background:#000;border-top:1px solid rgba(255,255,255,.08);padding:48px 0;color:var(--muted);font-size:.95rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .foot img{height:54px;width:auto}
+  footer a{color:var(--orange);text-decoration:none}
+
+  /* Reveal animation (content stays visible without JS) */
+  .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+
+  @media (max-width:900px){
+    .hero-grid,.split,.g2{grid-template-columns:1fr}
+    .g3,.g4{grid-template-columns:1fr 1fr}
+    .hero-img{aspect-ratio:16/10}
+    .av-pair .item{grid-template-columns:1fr}
+    section{padding:72px 0}
+    .menu-btn{display:block}
+    .nav ul{
+      display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;
+      background:#0b0b0b;padding:20px 24px;gap:18px;align-items:flex-start;
+      border-bottom:1px solid rgba(255,255,255,.08)
+    }
+    .nav ul.open{display:flex}
+  }
+  @media (max-width:600px){
+    .g3,.g4{grid-template-columns:1fr}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" aria-label="404 IT Solutions home"><img src="images/logo.png" alt="404 IT Solutions logo"></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#residential">Residential</a></li>
+      <li><a class="btn btn-primary" href="#contact">Get Started</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero -->
+  <section class="hero stars">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <h1>Welcome to 404 IT Solutions: Your Complete Technology Partner</h1>
+        <p>Empowering businesses with comprehensive IT services that drive growth and innovation. From infrastructure to security, we're your trusted technology partner.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">Get Started</a>
+          <a class="btn btn-outline" href="#services">Our Services</a>
+        </div>
+      </div>
+      <div class="hero-img reveal"><img src="images/hero-datacenter.jpg" alt="Rows of glowing server racks in a data centre"></div>
+    </div>
+  </section>
+
+  <!-- 2. Why us -->
+  <section class="why on-brown">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">WHY US</span>
+        <h2>Why Choose 404 IT Solutions?</h2>
+        <h3 class="sub">Your Success, Our Mission</h3>
+        <p class="lead">We deliver end-to-end IT services with precision, reliability, and unwavering commitment to excellence.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card accent reveal"><h3>Trusted Expertise</h3><p>Seasoned professionals delivering tailored IT solutions for businesses of all sizes</p></div>
+        <div class="card accent reveal"><h3>Complete Coverage</h3><p>From low voltage wiring to advanced network design—we handle everything seamlessly</p></div>
+        <div class="card accent reveal"><h3>Focus on Growth</h3><p>Keep your technology running smoothly while you concentrate on what matters most</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Core services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head center reveal"><h2>Our Core Services at a Glance</h2></div>
+      <div class="grid g3">
+        <div class="svc reveal">
+          <img src="images/svc-wiring.jpg" alt="Structured cabling">
+          <h3>Low Voltage Wiring</h3>
+          <p>Reliable infrastructure foundation for voice, data, and security systems. Expert installation ensuring optimal performance and compliance with industry standards.</p>
+        </div>
+        <div class="svc reveal">
+          <img src="images/svc-network.jpg" alt="Network rack with patch cables">
+          <h3>Network Design &amp; Installation</h3>
+          <p>Custom-built networks optimized for performance and scalability. We architect solutions that grow with your business needs and maximize efficiency.</p>
+        </div>
+        <div class="svc reveal">
+          <img src="images/svc-support.jpg" alt="Technician working on computer hardware">
+          <h3>Hardware &amp; Software Support</h3>
+          <p>Proactive maintenance and rapid troubleshooting for all your devices. Minimize downtime with our responsive, expert support team available when you need us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AV & security -->
+  <section class="on-orange">
+    <div class="container">
+      <div class="section-head reveal"><h2>Audio Video &amp; Security Systems Installation</h2></div>
+      <div class="av-pair">
+        <div class="item reveal">
+          <div class="media"><img src="images/av.jpg" alt="Professional AV installation"></div>
+          <div class="card"><h3>Professional AV Solutions</h3><p>Transform your spaces with cutting-edge audio-visual technology. We design and install professional AV setups for conference rooms, classrooms, and commercial environments that enhance collaboration and communication.</p></div>
+        </div>
+        <div class="item reveal">
+          <div class="card"><h3>Advanced Security Systems</h3><p>Protect what matters most with state-of-the-art security installations. Our comprehensive solutions include CCTV surveillance, access control systems, and intelligent alarm monitoring for complete facility protection.</p></div>
+          <div class="media"><img src="images/security.jpg" alt="Security camera monitoring on multiple screens"></div>
+        </div>
+        <div class="card reveal"><h3>Integrated Solutions</h3><p>Seamlessly combine AV and security systems for unified control and enhanced operational efficiency across all your facilities</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Network -->
+  <section class="bg-img" style="background-image:url('images/network-bg.jpg')">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">NETWORK EXCELLENCE</span>
+        <h2>Tailored Network Solutions That Scale With You</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card reveal"><div class="step-num">1</div><h3>Assess</h3><p>Comprehensive network assessments identify your unique requirements and growth potential</p></div>
+        <div class="card reveal"><div class="step-num">2</div><h3>Implement</h3><p>Deploy wired and wireless solutions using future-proof technology and best practices</p></div>
+        <div class="card reveal"><div class="step-num">3</div><h3>Monitor</h3><p>Ongoing monitoring and management ensure maximum uptime, security, and performance</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Hardware & software support -->
+  <section class="stars">
+    <div class="container split">
+      <div class="reveal">
+        <h2>Hardware &amp; Software Support You Can Count On</h2>
+        <div class="media" style="margin-top:24px"><img src="images/support.jpg" alt="Support technician with a headset"></div>
+      </div>
+      <div class="stack">
+        <div class="card accent reveal"><h3>On-Site &amp; Remote Support</h3><p>Flexible support options deliver quick issue resolution wherever you are. Our technicians provide expert assistance both in-person and remotely for maximum convenience.</p></div>
+        <div class="card accent reveal"><h3>Vendor-Neutral Expertise</h3><p>Comprehensive knowledge across all major platforms and devices. We work with any technology stack to provide unbiased, expert recommendations and support.</p></div>
+        <div class="card accent reveal"><h3>Proactive Maintenance</h3><p>Scheduled maintenance plans prevent costly downtime and extend equipment life. Stay ahead of issues with our preventative care approach.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Process -->
+  <section class="on-orange" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">OUR PROCESS</span>
+        <h2>From Consultation to Completion</h2>
+        <p class="lead">We follow a proven methodology to ensure every project exceeds expectations and delivers measurable results for your business.</p>
+      </div>
+      <div class="grid g4">
+        <div class="card reveal"><div class="step-num">1</div><h3>Initial Consultation</h3><p>We begin by understanding your business goals, technical challenges, and vision for the future. Our experts listen carefully to craft solutions aligned with your objectives.</p></div>
+        <div class="card reveal"><div class="step-num">2</div><h3>Solution Design</h3><p>Receive a customized solution design with transparent pricing and realistic timelines. We provide detailed proposals that outline every aspect of your project.</p></div>
+        <div class="card reveal"><div class="step-num">3</div><h3>Professional Installation</h3><p>Our certified technicians handle installation, rigorous testing, and comprehensive staff training to ensure smooth adoption and immediate productivity.</p></div>
+        <div class="card reveal"><div class="step-num">4</div><h3>Ongoing Support</h3><p>Dedicated post-installation support and continuous improvement keep your systems optimized. We're partners in your long-term technology success.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Success stories -->
+  <section class="bg-img" id="results" style="background-image:url('images/success-bg.jpg')">
+    <div class="container">
+      <div class="section-head reveal"><h2>Success Stories: How We've Transformed Businesses</h2></div>
+      <div class="grid g2">
+        <div class="card accent reveal"><h3>Office Network Transformation</h3><p>Upgraded a mid-sized office with comprehensive network infrastructure and integrated security system, reducing downtime by 40% and enhancing productivity across all departments.</p></div>
+        <div class="card accent reveal"><h3>Conference Center Excellence</h3><p>Delivered full AV integration for a premier conference center, dramatically enhancing client engagement and event quality with cutting-edge presentation technology.</p></div>
+      </div>
+      <blockquote class="reveal">"404 IT Solutions transformed our infrastructure. Their responsiveness and expertise are unmatched. We've seen dramatic improvements in reliability and our team's productivity has soared."</blockquote>
+      <div class="grid g3">
+        <div class="stat reveal"><div class="stat-num">40%</div><div class="label">Downtime Reduction</div><p>Average decrease in technical issues</p></div>
+        <div class="stat reveal"><div class="stat-num">100+</div><div class="label">Projects Delivered</div><p>Successfully completed installations</p></div>
+        <div class="stat reveal"><div class="stat-num">98%</div><div class="label">Client Satisfaction</div><p>Businesses that recommend us</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Contact -->
+  <section class="stars" id="contact">
+    <div class="container split">
+      <div class="reveal">
+        <h2>Get In Touch: Let's Build Your IT Future Together</h2>
+        <h3 style="color:var(--orange);margin-top:10px">Ready to Transform Your Technology?</h3>
+        <p>Connect with our team today for a free consultation. We'll assess your needs, explore solutions, and show you how 404 IT Solutions can elevate your business.</p>
+        <div class="contact-list">
+          <div class="row"><span class="n">01</span><div><h3>Free Consultation</h3><p>Comprehensive needs assessment at no cost</p></div></div>
+          <div class="row"><span class="n">02</span><div><h3>Flexible Plans</h3><p>Support options for all business sizes and budgets</p></div></div>
+          <div class="row"><span class="n">03</span><div><h3>Quick Response</h3><p>Schedule a call or request a quote today</p></div></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:info@404itsolutions.com?subject=Consultation%20request">Contact Us Now</a>
+          <a class="btn btn-outline" href="mailto:info@404itsolutions.com?subject=Quote%20request">Request Quote</a>
+        </div>
+      </div>
+      <div class="media reveal"><img src="images/contact.jpg" alt="IT professional at work"></div>
+    </div>
+  </section>
+
+  <!-- 10. Closing CTA -->
+  <section class="on-orange">
+    <div class="container">
+      <div class="section-head reveal"><h2>404 IT Solutions — Technology That Works For You</h2></div>
+      <div class="grid g3">
+        <div class="card reveal"><h3>Reliable Infrastructure</h3><p>Empower your business with scalable and secure IT solutions built on proven technology and industry best practices</p></div>
+        <div class="card reveal"><h3>Committed Partnership</h3><p>Partner with a dedicated team committed to your success every step of the way, from planning through implementation and beyond</p></div>
+        <div class="card reveal"><h3>Peace of Mind</h3><p>Experience confidence knowing your critical technology infrastructure is in expert hands with 24/7 support and proactive monitoring</p></div>
+      </div>
+      <p class="lead reveal" style="margin-top:36px;color:#2a1607;font-weight:500">Transform your business technology with 404 IT Solutions. Let's create an IT environment that drives productivity, enhances security, and supports your growth ambitions. Contact us today to get started.</p>
+    </div>
+  </section>
+
+  <!-- 11. Home entertainment -->
+  <section class="stars" id="residential">
+    <div class="container">
+      <div class="section-head reveal"><h2>Elevate Your Home Entertainment with Professional AV Installation</h2></div>
+      <div class="grid g3">
+        <div class="card accent reveal"><h3>Custom Home Theater Setup</h3><p>Transform your living space into a cinematic masterpiece. We design and install custom home theaters with stunning visuals, immersive audio, and perfectly calibrated acoustics for an unparalleled experience.</p></div>
+        <div class="card accent reveal"><h3>Smart Entertainment Systems</h3><p>Integrate intelligent entertainment solutions throughout your home. Enjoy multi-room audio, seamless streaming, and effortless control for a personalized experience tailored to your lifestyle and preferences.</p></div>
+        <div class="card accent reveal"><h3>Unified Control &amp; Automation</h3><p>Simplify your experience with our intuitive control systems. Manage all your AV components, lighting, and climate from a single interface, bringing harmony and convenience to your entire smart home ecosystem.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Troubleshooting -->
+  <section class="on-brown">
+    <div class="container">
+      <div class="banner reveal"><img src="images/troubleshoot-banner.jpg" alt="Technician diagnosing a server rack"></div>
+      <div class="section-head reveal">
+        <h2>Responsive Troubleshooting &amp; Expert Support</h2>
+        <p class="lead">When IT challenges arise, you need a partner who responds quickly and effectively. Our dedicated support team is here to ensure your technology never holds you back.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card reveal"><h3>Rapid Diagnostics</h3><p>Our experts quickly pinpoint issues, ensuring minimal disruption to your operations. We get to the root of the problem fast.</p></div>
+        <div class="card reveal"><h3>Efficient Resolution</h3><p>We don't just find problems; we fix them. Our team implements effective, long-lasting solutions to get your systems running smoothly.</p></div>
+        <div class="card reveal"><h3>24/7 Emergency Support</h3><p>Critical issues don't wait. Our dedicated emergency support team is always ready to respond, providing immediate assistance when you need it most.</p></div>
+        <div class="card reveal"><h3>Proactive Maintenance</h3><p>Beyond reactive fixes, we offer preventative maintenance to foresee and address potential problems, safeguarding your infrastructure against future failures.</p></div>
+      </div>
+      <p class="lead reveal" style="margin-top:32px">Whether you're a residential client needing quick help or a commercial business requiring comprehensive IT management, our solutions are tailored to your needs.</p>
+    </div>
+  </section>
+
+  <!-- 13. Residential network -->
+  <section class="stars">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">RESIDENTIAL SERVICES</span>
+        <h2>Elevate Your Home Network with Our Expert Solutions</h2>
+      </div>
+      <div class="grid g4">
+        <div class="card accent reveal"><h3>Residential Network Installation</h3><p>Professional setup for a robust home network, ensuring seamless and efficient connectivity for all your devices.</p></div>
+        <div class="card accent reveal"><h3>WiFi Optimization</h3><p>Maximize wireless coverage and speed throughout your entire home. Eliminate dead zones and enjoy uninterrupted streaming and browsing.</p></div>
+        <div class="card accent reveal"><h3>Smart Home Integration</h3><p>Seamlessly connect and integrate all your smart home devices for a truly automated and responsive living environment.</p></div>
+        <div class="card accent reveal"><h3>Advanced Network Security</h3><p>Safeguard your personal data and devices with state-of-the-art network security protocols, keeping your home safe from cyber threats.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. Home solutions -->
+  <section class="on-orange">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">HOME SOLUTIONS</span>
+        <h2>Home Installation: Modern Living, Seamless Technology</h2>
+        <p class="lead">Transform your home into a smart, connected sanctuary with our expert IT installation and automation services.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card reveal"><h3>Residential IT Setup</h3><p>Establish robust home networks and internet connectivity, ensuring seamless integration of all your personal devices for reliable performance.</p></div>
+        <div class="card reveal"><h3>Structured Home Wiring</h3><p>Professional low-voltage wiring installation for optimal data, voice, and video distribution, creating a future-proof foundation for your smart home.</p></div>
+        <div class="card reveal"><h3>Smart Home Automation</h3><p>Integrate smart lighting, security, climate, and entertainment systems, creating an intuitive and connected living experience tailored to your lifestyle.</p></div>
+      </div>
+      <div class="btn-row reveal"><a class="btn btn-primary" href="#contact">Book a Free Consultation</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <img src="images/logo.png" alt="404 IT Solutions">
+    <div><a href="mailto:info@404itsolutions.com">info@404itsolutions.com</a></div>
+    <div>&copy; <span id="yr">2026</span> 404 IT Solutions. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // Mobile menu
+  const btn = document.querySelector('.menu-btn'), menu = document.querySelector('.nav ul');
+  btn.addEventListener('click', () => { const o = menu.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  // Scroll reveal
+  const els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+    els.forEach(el => io.observe(el));
+  } else { els.forEach(el => el.classList.add('in')); }
+</script>
+</body>
+</html>
