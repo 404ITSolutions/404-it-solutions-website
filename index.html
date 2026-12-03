@@ -132,6 +132,8 @@
   .services h2,.services h3{color:#111}
   .svc{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
   .svc img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:3px solid var(--orange)}
+  .svc .more{color:var(--orange-deep);font-weight:600;text-decoration:none;white-space:nowrap}
+  .svc .more:hover{text-decoration:underline}
 
   /* Split media */
   .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -273,7 +275,7 @@
   <section class="services" id="services">
     <div class="container">
       <div class="section-head center reveal"><h2>Our Core Services at a Glance</h2></div>
-      <div class="grid g4">
+      <div class="grid g3">
         <div class="svc reveal">
           <img src="images/svc-wiring.jpg" alt="Bundle of Cat6 network cables terminated in a panel">
           <h3>Low Voltage Wiring</h3>
@@ -285,14 +287,24 @@
           <p>Custom-built networks optimized for performance and scalability. We architect solutions that grow with your business needs and maximize efficiency.</p>
         </div>
         <div class="svc reveal">
-          <img src="images/svc-support.jpg" alt="Technician working at a computer">
-          <h3>Hardware &amp; Software Support</h3>
-          <p>Proactive maintenance and rapid troubleshooting for all your devices. Minimize downtime with our responsive, expert support team available when you need us.</p>
+          <img src="images/svc-wifi.jpg" alt="Wi-Fi router with antennas">
+          <h3>Business Wi-Fi</h3>
+          <p>Professionally designed Wi-Fi with full coverage and no dead zones. We plan access point placement, separate guest and staff networks, and tune everything for speed and reliability.</p>
+        </div>
+        <div class="svc reveal">
+          <img src="images/svc-security.jpg" alt="Security cameras mounted on a wall">
+          <h3>Security Cameras &amp; Access Control</h3>
+          <p>Camera systems and door access you can manage from anywhere. We install, configure, and support surveillance and entry systems that keep your premises secure.</p>
         </div>
         <div class="svc reveal">
           <img src="images/svc-av.jpg" alt="Presentation room with projection screens">
           <h3>Audio/Video Design &amp; Installation</h3>
           <p>Professional setup and support for conference rooms, displays, projectors, and audio systems. We ensure your meetings run smoothly with reliable hardware and clean installs.</p>
+        </div>
+        <div class="svc reveal">
+          <img src="images/svc-support.jpg" alt="Technician working at a computer">
+          <h3>IT Support &amp; Monitoring</h3>
+          <p>Proactive monitoring, maintenance, and fast troubleshooting for all your devices, available per call or on a monthly plan. <a class="more" href="#plans">See support plans &rarr;</a></p>
         </div>
       </div>
     </div>
