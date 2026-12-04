@@ -83,6 +83,7 @@
   .nav ul{display:flex;gap:28px;list-style:none;align-items:center}
   .nav ul a{text-decoration:none;font-weight:500;color:var(--text);font-size:.95rem}
   .nav ul a:hover{color:var(--orange)}
+  .nav ul a.active:not(.btn){color:var(--orange)}
   .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
 
   /* Buttons */
@@ -245,11 +246,11 @@
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <ul>
       <li><a href="#services">Services</a></li>
+      <li><a href="#av-security">Security &amp; AV</a></li>
+      <li><a href="#unifi">UniFi</a></li>
       <li><a href="#plans">Support Plans</a></li>
-      <li><a href="#residential">Residential</a></li>
-      <li><a href="#process">Process</a></li>
-      <li><a href="#credentials">Our Promise</a></li>
-      <li><a class="btn btn-primary" href="#contact">Get Started</a></li>
+      <li><a href="#residential">For Home</a></li>
+      <li><a class="btn btn-primary" href="#contact">Free Consultation</a></li>
     </ul>
   </div>
 </header>
@@ -263,7 +264,7 @@
         <h1>Welcome to <span class="brand">4<span class="brand-0">0</span>4</span> IT Solutions: Your Complete Technology Partner</h1>
         <p>Networks, Wi-Fi, structured cabling, AV, security cameras and access control for small businesses and homes across the Lower Mainland, plus ongoing IT support and monitoring, by the call or on a monthly plan. Clear quotes, no surprises.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#contact">Get Started</a>
+          <a class="btn btn-primary" href="#contact">Free Consultation</a>
           <a class="btn btn-outline" href="#services">Our Services</a>
         </div>
         <ul class="trust">
@@ -488,7 +489,7 @@
   </section>
 
   <!-- 9. Credentials -->
-  <section class="bg-grey" id="credentials">
+  <section class="bg-grey" id="promise">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">OUR PROMISE</span>
@@ -587,6 +588,10 @@
       st.textContent = 'Sorry, that didn\'t go through. Please email info@404itsolutions.com directly.'; st.classList.add('err');
     } finally { btn.disabled = false; }
   });
+  // Highlight the menu item for the section in view
+  const navLinks=[...document.querySelectorAll('.nav ul a:not(.btn)')];
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)); } }),{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main > section').forEach(sec=>spy.observe(sec));
   // Scroll reveal
   const els = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
