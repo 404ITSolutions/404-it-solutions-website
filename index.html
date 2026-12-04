@@ -560,7 +560,7 @@
   btn.addEventListener('click', () => { const o = menu.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
   // Contact form: sends through Web3Forms once FORM_KEY is set; until then it opens a pre-filled email.
-  const FORM_KEY = '';
+  const FORM_KEY = 'ddaa4403-1eb9-4c34-bf70-88233c2706ea';
   const form = document.getElementById('contact-form');
   if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
