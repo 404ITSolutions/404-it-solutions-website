@@ -43,6 +43,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
   html{color-scheme:dark}
+  html,body{overflow-x:clip;max-width:100%}
   :root{
     --orange:#FE7E2E;
     --orange-deep:#E86A1C;
@@ -207,7 +208,7 @@
   .cform textarea{resize:vertical}
   .cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--orange);outline-offset:1px;border-color:transparent}
   .cform .btn{justify-self:start;cursor:pointer;font-family:inherit}
-  .cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .cform .hp{position:absolute;width:1px;height:1px;margin:0;padding:0;border:0;opacity:0;overflow:hidden;clip-path:inset(50%);pointer-events:none}
   .fstatus{font-size:.95rem;min-height:1.2em}
   .privacy{font-size:.82rem;color:var(--muted);margin-top:-6px}
   .privacy a{color:var(--muted)}
