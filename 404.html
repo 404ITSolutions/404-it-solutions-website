@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found | 404 IT Solutions</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Saira:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--orange:#FE7E2E;--orange-deep:#E86A1C;--silver:#B4C3C6;--text:#E5E0DF;--muted:#CACACB}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Roboto',system-ui,sans-serif;background:#050505;color:var(--text);min-height:100vh;display:flex;flex-direction:column}
+  header{border-bottom:1px solid rgba(255,255,255,.06)}
+  .bar{max-width:1120px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center}
+  .bar img{height:46px;width:auto}
+  main{flex:1;display:grid;place-items:center;padding:64px 24px;text-align:center}
+  .code{font-family:'Saira',sans-serif;font-weight:700;font-size:clamp(6rem,22vw,11rem);line-height:1;color:var(--silver);letter-spacing:.02em}
+  .code span{color:var(--orange)}
+  h1{font-family:'Saira',sans-serif;font-weight:600;color:#fff;font-size:clamp(1.6rem,4vw,2.3rem);margin:18px 0 12px}
+  p{max-width:520px;margin:0 auto;font-size:1.08rem;line-height:1.6}
+  .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--orange);transition:.2s}
+  .btn-primary{background:var(--orange);color:#1a0d04}
+  .btn-primary:hover{background:var(--orange-deep);border-color:var(--orange-deep)}
+  .btn-outline{color:#fff}
+  .btn-outline:hover{background:rgba(254,126,46,.12)}
+  footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 24px;text-align:center;font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="bar"><a href="/" aria-label="404 IT Solutions home"><img src="/images/logo.png" alt="404 IT Solutions logo"></a></div></header>
+<main>
+  <div>
+    <div class="code" aria-hidden="true">4<span>0</span>4</div>
+    <h1>Page not found</h1>
+    <p>This page went offline, but don't worry, tracking down what's broken is what we do. Let's get you back on track.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="/">Back to Home</a>
+      <a class="btn btn-outline" href="/#contact">Free Consultation</a>
+    </div>
+  </div>
+</main>
+<footer>&copy; <span id="yr">2026</span> 404 IT Solutions. All rights reserved.</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
